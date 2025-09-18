@@ -1,0 +1,1 @@
+../build-Debug/EstructuraDeDatos/main.cpp.o   

@@ -1,0 +1,33 @@
+[{
+  "file": "C:\\Users\\javim\\OneDrive\\Documentos\\UAH\\Estructura de datos\\Estructura de datos\\prueba\\main.cpp",
+  "directory": "C:\\Users\\javim\\OneDrive\\Documentos\\UAH\\Estructura de datos\\Estructura de datos\\prueba",
+  "command": "clang++ -c \"C:\\Users\\javim\\OneDrive\\Documentos\\UAH\\Estructura de datos\\Estructura de datos\\prueba\\main.cpp\" -o \"C:\\Users\\javim\\OneDrive\\Documentos\\UAH\\Estructura de datos\\Estructura de datos\\prueba\\main.cpp\".o  -I. -I.  -gdwarf-2  -O0  -Wall"
+ }, {
+  "file": "C:\\Users\\javim\\OneDrive\\Documentos\\UAH\\Estructura de datos\\Estructura de datos\\ejemplo7\\main.cpp",
+  "directory": "C:\\Users\\javim\\OneDrive\\Documentos\\UAH\\Estructura de datos\\Estructura de datos\\ejemplo7",
+  "command": "clang++ -c \"C:\\Users\\javim\\OneDrive\\Documentos\\UAH\\Estructura de datos\\Estructura de datos\\ejemplo7\\main.cpp\" -o \"C:\\Users\\javim\\OneDrive\\Documentos\\UAH\\Estructura de datos\\Estructura de datos\\ejemplo7\\main.cpp\".o  -I. -I.  -gdwarf-2  -O0  -Wall"
+ }, {
+  "file": "C:\\Users\\javim\\OneDrive\\Documentos\\UAH\\Estructura de datos\\Estructura de datos\\ejemplo6\\main.cpp",
+  "directory": "C:\\Users\\javim\\OneDrive\\Documentos\\UAH\\Estructura de datos\\Estructura de datos\\ejemplo6",
+  "command": "clang++ -c \"C:\\Users\\javim\\OneDrive\\Documentos\\UAH\\Estructura de datos\\Estructura de datos\\ejemplo6\\main.cpp\" -o \"C:\\Users\\javim\\OneDrive\\Documentos\\UAH\\Estructura de datos\\Estructura de datos\\ejemplo6\\main.cpp\".o  -I. -I.  -gdwarf-2  -O0  -Wall"
+ }, {
+  "file": "C:\\Users\\javim\\OneDrive\\Documentos\\UAH\\Estructura de datos\\Estructura de datos\\ejemplo5\\main.cpp",
+  "directory": "C:\\Users\\javim\\OneDrive\\Documentos\\UAH\\Estructura de datos\\Estructura de datos\\ejemplo5",
+  "command": "clang++ -c \"C:\\Users\\javim\\OneDrive\\Documentos\\UAH\\Estructura de datos\\Estructura de datos\\ejemplo5\\main.cpp\" -o \"C:\\Users\\javim\\OneDrive\\Documentos\\UAH\\Estructura de datos\\Estructura de datos\\ejemplo5\\main.cpp\".o  -I. -I.  -gdwarf-2  -O0  -Wall"
+ }, {
+  "file": "C:\\Users\\javim\\OneDrive\\Documentos\\UAH\\Estructura de datos\\Estructura de datos\\ejemplo4\\main.cpp",
+  "directory": "C:\\Users\\javim\\OneDrive\\Documentos\\UAH\\Estructura de datos\\Estructura de datos\\ejemplo4",
+  "command": "clang++ -c \"C:\\Users\\javim\\OneDrive\\Documentos\\UAH\\Estructura de datos\\Estructura de datos\\ejemplo4\\main.cpp\" -o \"C:\\Users\\javim\\OneDrive\\Documentos\\UAH\\Estructura de datos\\Estructura de datos\\ejemplo4\\main.cpp\".o  -I. -I.  -gdwarf-2  -O0  -Wall"
+ }, {
+  "file": "C:\\Users\\javim\\OneDrive\\Documentos\\UAH\\Estructura de datos\\Estructura de datos\\ejemplo8\\main.cpp",
+  "directory": "C:\\Users\\javim\\OneDrive\\Documentos\\UAH\\Estructura de datos\\Estructura de datos\\ejemplo8",
+  "command": "clang++ -c \"C:\\Users\\javim\\OneDrive\\Documentos\\UAH\\Estructura de datos\\Estructura de datos\\ejemplo8\\main.cpp\" -o \"C:\\Users\\javim\\OneDrive\\Documentos\\UAH\\Estructura de datos\\Estructura de datos\\ejemplo8\\main.cpp\".o  -I. -I.  -gdwarf-2  -O0  -Wall"
+ }, {
+  "file": "C:\\Users\\javim\\OneDrive\\Documentos\\UAH\\Estructura de datos\\Estructura de datos\\ejemplo3\\main.cpp",
+  "directory": "C:\\Users\\javim\\OneDrive\\Documentos\\UAH\\Estructura de datos\\Estructura de datos\\ejemplo3",
+  "command": "clang++ -c \"C:\\Users\\javim\\OneDrive\\Documentos\\UAH\\Estructura de datos\\Estructura de datos\\ejemplo3\\main.cpp\" -o \"C:\\Users\\javim\\OneDrive\\Documentos\\UAH\\Estructura de datos\\Estructura de datos\\ejemplo3\\main.cpp\".o  -I. -I.  -gdwarf-2  -O0  -Wall"
+ }, {
+  "file": "C:\\Users\\javim\\OneDrive\\Documentos\\UAH\\Estructura de datos\\Estructura de datos\\ejemplo2\\main.cpp",
+  "directory": "C:\\Users\\javim\\OneDrive\\Documentos\\UAH\\Estructura de datos\\Estructura de datos\\ejemplo2",
+  "command": "clang++ -c \"C:\\Users\\javim\\OneDrive\\Documentos\\UAH\\Estructura de datos\\Estructura de datos\\ejemplo2\\main.cpp\" -o \"C:\\Users\\javim\\OneDrive\\Documentos\\UAH\\Estructura de datos\\Estructura de datos\\ejemplo2\\main.cpp\".o  -I. -I.  -gdwarf-2  -O0  -Wall"
+ }]
