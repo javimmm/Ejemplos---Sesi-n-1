@@ -1,0 +1,25 @@
+[{
+  "file": "C:\\1 UAH\\2 anno\\1 cuatri\\Estructura de datos\\Ejemplos - Sesion 2 jmm\\Ejemplos - Sesion 2 jmm\\Ejemplo_12\\main.cpp",
+  "directory": "C:\\1 UAH\\2 anno\\1 cuatri\\Estructura de datos\\Ejemplos - Sesion 2 jmm\\Ejemplos - Sesion 2 jmm\\Ejemplo_12",
+  "command": "clang++ -c \"C:\\1 UAH\\2 anno\\1 cuatri\\Estructura de datos\\Ejemplos - Sesion 2 jmm\\Ejemplos - Sesion 2 jmm\\Ejemplo_12\\main.cpp\" -o \"C:\\1 UAH\\2 anno\\1 cuatri\\Estructura de datos\\Ejemplos - Sesion 2 jmm\\Ejemplos - Sesion 2 jmm\\Ejemplo_12\\main.cpp\".o  -I. -I.  -gdwarf-2  -O0  -Wall"
+ }, {
+  "file": "C:\\1 UAH\\2 anno\\1 cuatri\\Estructura de datos\\Ejemplos - Sesion 2 jmm\\Ejemplos - Sesion 2 jmm\\Ejemplo_11\\main.cpp",
+  "directory": "C:\\1 UAH\\2 anno\\1 cuatri\\Estructura de datos\\Ejemplos - Sesion 2 jmm\\Ejemplos - Sesion 2 jmm\\Ejemplo_11",
+  "command": "clang++ -c \"C:\\1 UAH\\2 anno\\1 cuatri\\Estructura de datos\\Ejemplos - Sesion 2 jmm\\Ejemplos - Sesion 2 jmm\\Ejemplo_11\\main.cpp\" -o \"C:\\1 UAH\\2 anno\\1 cuatri\\Estructura de datos\\Ejemplos - Sesion 2 jmm\\Ejemplos - Sesion 2 jmm\\Ejemplo_11\\main.cpp\".o  -I. -I.  -gdwarf-2  -O0  -Wall"
+ }, {
+  "file": "C:\\1 UAH\\2 anno\\1 cuatri\\Estructura de datos\\Ejemplos - Sesion 2 jmm\\Ejemplos - Sesion 2 jmm\\Ejemplo_10\\main.cpp",
+  "directory": "C:\\1 UAH\\2 anno\\1 cuatri\\Estructura de datos\\Ejemplos - Sesion 2 jmm\\Ejemplos - Sesion 2 jmm\\Ejemplo_10",
+  "command": "clang++ -c \"C:\\1 UAH\\2 anno\\1 cuatri\\Estructura de datos\\Ejemplos - Sesion 2 jmm\\Ejemplos - Sesion 2 jmm\\Ejemplo_10\\main.cpp\" -o \"C:\\1 UAH\\2 anno\\1 cuatri\\Estructura de datos\\Ejemplos - Sesion 2 jmm\\Ejemplos - Sesion 2 jmm\\Ejemplo_10\\main.cpp\".o  -I. -I.  -gdwarf-2  -O0  -Wall"
+ }, {
+  "file": "C:\\1 UAH\\2 anno\\1 cuatri\\Estructura de datos\\Ejemplos - Sesion 2 jmm\\Ejemplos - Sesion 2 jmm\\Ejemplo_09\\main.cpp",
+  "directory": "C:\\1 UAH\\2 anno\\1 cuatri\\Estructura de datos\\Ejemplos - Sesion 2 jmm\\Ejemplos - Sesion 2 jmm\\Ejemplo_09",
+  "command": "clang++ -c \"C:\\1 UAH\\2 anno\\1 cuatri\\Estructura de datos\\Ejemplos - Sesion 2 jmm\\Ejemplos - Sesion 2 jmm\\Ejemplo_09\\main.cpp\" -o \"C:\\1 UAH\\2 anno\\1 cuatri\\Estructura de datos\\Ejemplos - Sesion 2 jmm\\Ejemplos - Sesion 2 jmm\\Ejemplo_09\\main.cpp\".o  -I. -I.  -gdwarf-2  -O0  -Wall"
+ }, {
+  "file": "C:\\1 UAH\\2 anno\\1 cuatri\\Estructura de datos\\Ejemplos - Sesion 2 jmm\\Ejemplos - Sesion 2 jmm\\Ejemplos_paso_de_argumentos\\main.cpp",
+  "directory": "C:\\1 UAH\\2 anno\\1 cuatri\\Estructura de datos\\Ejemplos - Sesion 2 jmm\\Ejemplos - Sesion 2 jmm\\Ejemplos_paso_de_argumentos",
+  "command": "clang++ -c \"C:\\1 UAH\\2 anno\\1 cuatri\\Estructura de datos\\Ejemplos - Sesion 2 jmm\\Ejemplos - Sesion 2 jmm\\Ejemplos_paso_de_argumentos\\main.cpp\" -o \"C:\\1 UAH\\2 anno\\1 cuatri\\Estructura de datos\\Ejemplos - Sesion 2 jmm\\Ejemplos - Sesion 2 jmm\\Ejemplos_paso_de_argumentos\\main.cpp\".o  -I. -I.  -gdwarf-2  -O0  -Wall"
+ }, {
+  "file": "C:\\1 UAH\\2 anno\\1 cuatri\\Estructura de datos\\Ejemplos - Sesion 2 jmm\\Ejemplos - Sesion 2 jmm\\Ejemplo_Paso_por_referencia\\main.cpp",
+  "directory": "C:\\1 UAH\\2 anno\\1 cuatri\\Estructura de datos\\Ejemplos - Sesion 2 jmm\\Ejemplos - Sesion 2 jmm\\Ejemplo_Paso_por_referencia",
+  "command": "clang++ -c \"C:\\1 UAH\\2 anno\\1 cuatri\\Estructura de datos\\Ejemplos - Sesion 2 jmm\\Ejemplos - Sesion 2 jmm\\Ejemplo_Paso_por_referencia\\main.cpp\" -o \"C:\\1 UAH\\2 anno\\1 cuatri\\Estructura de datos\\Ejemplos - Sesion 2 jmm\\Ejemplos - Sesion 2 jmm\\Ejemplo_Paso_por_referencia\\main.cpp\".o  -I. -I.  -gdwarf-2  -O0  -Wall"
+ }]
