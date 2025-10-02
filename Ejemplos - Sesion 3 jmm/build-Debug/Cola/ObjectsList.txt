@@ -1,0 +1,1 @@
+../build-Debug/Cola/Cola.cpp.o ../build-Debug/Cola/NodoCola.cpp.o ../build-Debug/Cola/main.cpp.o   

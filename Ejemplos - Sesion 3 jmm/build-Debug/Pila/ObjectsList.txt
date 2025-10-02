@@ -1,0 +1,1 @@
+../build-Debug/Pila/Pila.cpp.o ../build-Debug/Pila/NodoPila.cpp.o ../build-Debug/Pila/main.cpp.o   
